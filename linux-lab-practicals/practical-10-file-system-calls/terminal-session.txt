@@ -1,0 +1,9 @@
+$ gcc file_system_calls.c -o file_system_calls
+$ ./file_system_calls
+Data written successfully.
+
+Contents of the file:
+Hello! This is a file system call demonstration in Linux.
+
+$ cat sample.txt
+Hello! This is a file system call demonstration in Linux.

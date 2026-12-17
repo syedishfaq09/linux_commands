@@ -1,0 +1,67 @@
+# Practical 8: Managing processes using Linux commands
+
+## A. ps
+
+$ ps
+# Displays processes associated with the current terminal.
+
+$ ps -ef
+# Displays all processes in full-format listing.
+
+$ ps aux
+# Displays detailed information about running processes.
+
+$ ps -u $USER
+# Displays processes owned by the current user.
+
+$ ps -p PID
+# Displays information about a specific process. Replace PID with a real PID.
+
+## B. top
+
+$ top
+# Useful keys while top is running:
+# P = sort by CPU usage
+# M = sort by memory usage
+# k = request termination of a process by PID
+# q = quit top
+
+## C. kill
+
+$ sleep 300 &
+$ jobs -l
+$ ps -ef | grep '[s]leep 300'
+$ kill PID
+# Replace PID with the process ID found above.
+
+$ ps -p PID
+# Verify whether the process has terminated.
+
+$ kill -9 PID
+# Force termination only when necessary.
+
+## D. nice and renice
+
+$ nice -n 10 sleep 300 &
+$ ps -o pid,ni,cmd -C sleep
+$ renice 15 -p PID
+# Replace PID with the actual process ID.
+
+# Nice value range:
+# -20 = highest scheduling priority
+#   0 = default nice value
+#  19 = lowest scheduling priority
+
+## E. fg and bg
+
+$ sleep 300
+# Press Ctrl+Z to suspend the foreground process.
+
+$ jobs
+$ bg
+$ fg
+# Press Ctrl+C to terminate the foreground job.
+
+# When multiple jobs exist, job numbers can be used:
+$ bg %1
+$ fg %1

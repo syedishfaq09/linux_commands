@@ -1,0 +1,22 @@
+$ chmod +x variables_input_arguments.sh
+$ ./variables_input_arguments.sh Linux Lab
+
+Hello Zubair
+Enter your department
+CSE
+Ok, you are from department of CSE
+Enter your city: Srinagar
+So, you are from: Srinagar
+Your shell script name is ./variables_input_arguments.sh
+You have also entered a few command line arguments.
+First argument: Linux
+Second argument: Lab
+Number of arguments: 2
+All arguments: Linux Lab
+
+Your biodata summarised:
+Your Name: Zubair
+Your Roll Number: 1
+Your Department: CSE
+Your City: Srinagar
+Your entered arguments: Linux Lab
