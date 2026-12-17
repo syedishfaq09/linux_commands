@@ -1,0 +1,16 @@
+$ sudo apt update
+$ sudo apt install build-essential -y
+
+$ gcc process.c -o process
+$ ./process
+Parent Process.
+Parent PID: 2450
+Child Process Created.
+Child PID: 2451
+Child process executing ls command:
+-rw-r--r-- 1 student student  ... process.c
+-rwxr-xr-x 1 student student  ... process
+Child process completed.
+Parent process resumes execution.
+
+# PIDs and ls output vary between systems.

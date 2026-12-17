@@ -1,0 +1,18 @@
+$ chmod +x menu.sh
+$ ./menu.sh
+===== MENU =====
+1. Check a file
+2. List files
+3. Display current directory
+4. Exit
+Enter your choice
+3
+/home/student/linux-lab-practicals
+===== MENU =====
+1. Check a file
+2. List files
+3. Display current directory
+4. Exit
+Enter your choice
+4
+Exiting program...
